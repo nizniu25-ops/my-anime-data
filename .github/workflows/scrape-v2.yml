@@ -26,3 +26,4 @@ jobs:
           git add anime.json
           git commit -m "Update anime data"
           git push
+          
